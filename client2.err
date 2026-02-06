@@ -1,0 +1,57 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+warning: unused import: `warn`
+ --> src/game/hand.rs:7:28
+  |
+7 | use tracing::{debug, info, warn};
+  |                            ^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src/game/hand.rs:128:13
+    |
+128 |         let mut min_raise = base_min_raise;
+    |             ----^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src/bevy/mod.rs:947:10
+    |
+947 |     let (mut pot_line, mut board_line) = if let Some(hand) = net_game.game.hand.as_ref() {
+    |          ----^^^^^^^^
+    |          |
+    |          help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/bevy/mod.rs:947:24
+    |
+947 |     let (mut pot_line, mut board_line) = if let Some(hand) = net_game.game.hand.as_ref() {
+    |                        ----^^^^^^^^^^
+    |                        |
+    |                        help: remove this `mut`
+
+warning: function `winner` is never used
+   --> src/game/eval.rs:195:8
+    |
+195 | pub fn winner<'a>(board: &[Card], cards: impl IntoIterator<Item = &'a [Card; 2]>) -> Option<usize> {
+    |        ^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `player_id` is never read
+  --> src/bevy/mod.rs:49:5
+   |
+48 | struct SeatContainer {
+   |        ------------- field in this struct
+49 |     player_id: u32,
+   |     ^^^^^^^^^
+
+warning: `poker2` (lib) generated 6 warnings (run `cargo fix --lib -p poker2` to apply 4 suggestions)
+warning: `poker2` (bin "poker2") generated 6 warnings (6 duplicates)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.90s
+     Running `target/debug/poker2`

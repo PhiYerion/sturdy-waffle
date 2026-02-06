@@ -1,0 +1,7 @@
+[2m2026-02-06T02:15:19.591547Z[0m [32m INFO[0m Matchbox Signaling Server: 0.0.0.0:3536
+[2m2026-02-06T02:15:23.394582Z[0m [32m INFO[0m Client connected 127.0.0.1:37510: PeerId(e89eab08-be89-4d4d-af4e-2d0017d4e6a6)
+[2m2026-02-06T02:15:23.430399Z[0m [32m INFO[0m Client connected 127.0.0.1:37520: PeerId(4426e32c-9026-4f68-b785-e88d8b156305)
+[2m2026-02-06T02:15:23.430510Z[0m [32m INFO[0m e89eab08-be89-4d4d-af4e-2d0017d4e6a6 -> "{\"NewPeer\":\"4426e32c-9026-4f68-b785-e88d8b156305\"}"
+[2m2026-02-06T02:20:40.213455Z[0m [33m WARN[0m Unrecoverable error with PeerId(4426e32c-9026-4f68-b785-e88d8b156305): Axum(Error { inner: Protocol(ResetWithoutClosingHandshake) })
+[2m2026-02-06T02:20:40.213554Z[0m [32m INFO[0m Removing peer: PeerId(4426e32c-9026-4f68-b785-e88d8b156305)
+[2m2026-02-06T02:20:40.213581Z[0m [32m INFO[0m Sent peer remove to: PeerId(e89eab08-be89-4d4d-af4e-2d0017d4e6a6)
